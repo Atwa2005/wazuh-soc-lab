@@ -1,16 +1,37 @@
-## Hi there 👋
+# Wazuh SOC Home Lab
 
-<!--
-**Atwa2005/Atwa2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Overview
+This project demonstrates a home SOC lab built using Wazuh SIEM for security monitoring and alert analysis across Windows and Linux systems.
 
-Here are some ideas to get you started:
+## Lab Environment
+- Windows Server
+- Windows 10
+- Ubuntu Linux
+- Wazuh SIEM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Features
+- Centralized log collection
+- Security event monitoring
+- Sysmon integration
+- Brute-force attack detection
+- Windows & Linux log analysis
+- Alert triage and investigation
+
+## Security Concepts
+- SIEM Monitoring
+- Incident Investigation
+- Log Correlation
+- MITRE ATT&CK Mapping
+- Threat Detection
+
+## Tools Used
+- Wazuh
+- Sysmon
+- Windows Event Viewer
+- Linux Logs
+- VirtualBox / VMware
+
+## Future Improvements
+- Custom Wazuh rules
+- Automated alert parsing
+- Python security automation scripts
